@@ -1,0 +1,31 @@
+name: flutter_bloc_practice
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^8.1.6
+  bloc: ^8.1.4
+  uuid: ^4.5.1
+  equatable: ^2.0.5
+  dio: ^5.7.0
+  freezed_annotation:
+  json_annotation:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner:
+  freezed:
+  json_serializable:
+
+flutter:
+  uses-material-design: true
